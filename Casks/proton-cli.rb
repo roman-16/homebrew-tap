@@ -3,25 +3,25 @@ cask "proton-cli" do
   binary "proton", target: "proton-cli"
   fish_completion "completions/proton-cli.fish"
 
-  version "5.6.0"
+  version "5.7.0"
 
   on_macos do
     on_arm do
-      sha256 "b49b2fe26cffb481bef2ae37645a05e38adaa834978e30931c1c41fd92b5f6b8"
+      sha256 "8bc6982a69f322c11294cb30723c62fc0d6ec0fad05d96e551ccc0f816a4e9ba"
       url "https://github.com/roman-16/proton-cli/releases/download/v#{version}/proton-cli_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5430e9c71098d84ae1f7eb2657119363c2ea1e5adf2369691d1ff39ac7295301"
+      sha256 "7ca620472364b2cc3b184426a70a26390f9796ef42bef1d7a52ef583c8fb539a"
       url "https://github.com/roman-16/proton-cli/releases/download/v#{version}/proton-cli_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "691ace02eb68a60bd6e3b83ee86eff01a195f63c7cd29fc59dcc580d6242505b"
+      sha256 "a231ae3c58e81e23352d8a38a47c9dab17de86c515175087db911eb67cf78619"
       url "https://github.com/roman-16/proton-cli/releases/download/v#{version}/proton-cli_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "023a38050ecc9762dd42bb26bf11e310e1e6d0f3d055430039811955d344f6b8"
+      sha256 "e508a54661924c13937596b43e536121fa0cd4e073ba8bb164f496f959752c19"
       url "https://github.com/roman-16/proton-cli/releases/download/v#{version}/proton-cli_#{version}_linux_amd64.tar.gz"
     end
   end
